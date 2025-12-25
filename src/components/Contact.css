@@ -1,0 +1,17 @@
+.contact {
+    padding: 60px 40px;
+    background: white;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact input,
+.contact textarea {
+    padding: 10px;
+}

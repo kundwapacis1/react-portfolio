@@ -1,0 +1,12 @@
+.skills {
+    padding: 60px 40px;
+    background: white;
+    text-align: center;
+}
+ .skills ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+ }
